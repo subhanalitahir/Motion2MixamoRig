@@ -25,8 +25,6 @@ build/
 dist/
 
 # ── Local secrets / environment variables ────────────────────
-.env
-.env.*
 
 # ── Local tests and editor junk: not committed ───────────────
 tests/
@@ -35,3 +33,5 @@ scripts/verify_blender_addon.py
 
 # ── OS junk ──────────────────────────────────────────────────
 .DS_Store
+config.bat
+node_modules
