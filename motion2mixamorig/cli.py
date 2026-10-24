@@ -487,6 +487,8 @@ def build_parser() -> argparse.ArgumentParser:
 def diagnose(args: argparse.Namespace) -> int:
     from .diagnose import DEFAULT_THRESHOLD_CM, DIAGNOSTICS_HTML, DIAGNOSTICS_JSON, diagnose_run, summary_line
 
+import utils.transport
+import utils.session
     run_dir = Path(args.run_dir)
     threshold = DEFAULT_THRESHOLD_CM if args.threshold_cm is None else args.threshold_cm
     try:
